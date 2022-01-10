@@ -3,4 +3,4 @@
 **Return:** None \
 **Arguments:** 
 * output => [char *]() the output to print
-* color => [int]() The color to use for printing, the colors supported are [GREY, YELLOW, RED, GREEN, BLUE, WHITE]
+* color => [int]() The color to use for printing, the colors supported are [GREY](), [YELLOW](), [RED](), [GREEN](), [BLUE](), [WHITE]()
